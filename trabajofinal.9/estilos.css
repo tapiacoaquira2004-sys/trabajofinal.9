@@ -1,0 +1,331 @@
+/*=========================
+RESET
+=========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#efe5d0;
+}
+
+/*=========================
+BANNER
+=========================*/
+
+.banner{
+
+    width:100%;
+    height:220px;
+
+    background-image:url("../aguayo.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.logo{
+
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+
+    background:white;
+
+    padding:10px;
+
+    object-fit:cover;
+
+}
+
+.frase{
+
+    margin-top:15px;
+
+    background:#d8d8d8;
+
+    padding:10px 25px;
+
+    border-radius:20px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+/*=========================
+PORTADA
+=========================*/
+
+.hero{
+
+    width:100%;
+    height:620px;
+
+    background-image:url("../tarata.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    position:relative;
+
+}
+
+.capa{
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.35);
+
+    padding:50px;
+
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:80px;
+
+    line-height:85px;
+
+    font-family:Georgia, serif;
+
+}
+
+.hero p{
+
+    width:650px;
+
+    margin-top:30px;
+
+    color:white;
+
+    font-size:22px;
+
+    line-height:40px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    background:white;
+
+    color:black;
+
+    text-decoration:none;
+
+    border-radius:35px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#dddddd;
+
+}
+
+/*=========================
+MENU
+=========================*/
+
+nav{
+
+    background:#e7dcca;
+
+    padding:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#35414f;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    background:#1e2834;
+
+}
+
+/*=========================
+INFORMACION
+=========================*/
+
+.informacion{
+
+    background-image:url("../fondopaisaje.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    padding:70px 40px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:flex-start;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:rgba(255,255,255,.95);
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+.card h3{
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    line-height:30px;
+
+}
+
+.card ul{
+
+    padding-left:20px;
+
+}
+
+.card li{
+
+    line-height:28px;
+
+}
+
+/*=========================
+FOOTER
+=========================*/
+
+footer{
+
+    background:white;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+}
+
+.logos{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:nowrap;
+
+    gap:180px;
+
+    margin-bottom:25px;
+
+}
+
+.logos img{
+
+    width:auto;
+
+    object-fit:contain;
+
+    transition:.3s;
+
+}
+
+/* Ministerio de Cultura */
+.logos img:first-child{
+
+    height:70px;
+
+}
+
+/* Escudo de Tacna */
+.logos img:nth-child(2){
+
+    height:85px;
+
+}
+
+/* Escudo de Tarata */
+.logos img:nth-child(3){
+
+    height:85px;
+
+}
+
+.logos img:hover{
+
+    transform:scale(1.08);
+
+}
+
+footer p{
+
+    color:#666;
+
+    font-size:18px;
+
+    margin-top:10px;
+
+}
